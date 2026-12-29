@@ -1,0 +1,26 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw third-party voice corpora (re-download via src/download_*.py)
+data/
+data_audit/
+models/
+
+# Manuscript drafts and word-processor artifacts (excluded from repository)
+manuscript/
+*.docx
+*.doc
+*.pdf
+*.bak
+
+# Environments and OS/editor files
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
